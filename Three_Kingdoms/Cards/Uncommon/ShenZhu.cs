@@ -43,7 +43,7 @@ public class ShenZhu : CustomCardModel
             ArgumentNullException.ThrowIfNull(cardPlay.Target, "cardPlay.Target");
             await CardCmd.Discard(choiceContext, enumerable[0]);
             await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
-            .FromCard(this)
+            .FromCard(this, cardPlay)
             .Targeting(cardPlay.Target)
             .Execute(choiceContext);
             await CardPileCmd.Draw(choiceContext, 1, Owner);

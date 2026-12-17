@@ -29,7 +29,7 @@ public class KuangGu : CustomCardModel
     {
         CardPlayer.PlayCardSfx(SfxPath);
         int HpLost = Owner.Creature.CurrentHp - 1;
-        await CreatureCmd.Damage(choiceContext, Owner.Creature, HpLost, ValueProp.Unblockable | ValueProp.Unpowered | ValueProp.Move, this);
+        await CreatureCmd.Damage(choiceContext, Owner.Creature, HpLost, ValueProp.Unblockable | ValueProp.Unpowered | ValueProp.Move, Owner.Creature);
         await PowerCmd.Apply<KuangGuPower>(choiceContext, Owner.Creature, 1m, Owner.Creature, this);
     }
 

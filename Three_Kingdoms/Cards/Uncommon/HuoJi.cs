@@ -49,7 +49,7 @@ public class HuoJi : CustomCardModel
             return;
         }
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
-        .FromCard(this)
+        .FromCard(this, cardPlay)
         .TargetingAllOpponents(CombatState)
         .Execute(choiceContext);
         DynamicVars.Damage.BaseValue += DynamicVars["Increase"].BaseValue;

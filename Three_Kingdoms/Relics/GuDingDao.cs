@@ -17,7 +17,7 @@ public class GuDingDao : CustomRelicModel
     public override string PackedIconPath => $"res://Three_Kingdoms/images/relics/GuDingDao_sm.png";
     protected override string PackedIconOutlinePath => $"res://Three_Kingdoms/images/relics/GuDingDao_sm.png";
     protected override string BigIconPath => $"res://Three_Kingdoms/images/relics/GuDingDao_bg.png";
-    public override decimal ModifyHpLostAfterOstyLate(Creature target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource)
+    public override decimal ModifyHpLostAfterOstyLate(Creature target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource,DamagePreviewTiming timing)
     {
         if (!CombatManager.Instance.IsInProgress)
         {

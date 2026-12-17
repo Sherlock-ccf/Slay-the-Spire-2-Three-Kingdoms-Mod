@@ -6,7 +6,7 @@
     "THREE_KINGDOMS-GU_DING_DAO.description": "对拥有虚弱的敌人造成的伤害+3。",
     "THREE_KINGDOMS-GU_DING_DAO.flavor": "古锭刀",
     "THREE_KINGDOMS-INIT_RELIC_ONE.title": "三国杀-核心遗物",
-    "THREE_KINGDOMS-INIT_RELIC_ONE.description": "每回合结束时手牌至多存在[blue]{HandLimit:diff()}[/blue]张，多于则丢弃。回合结束不再自动丢弃手牌，首回合额外抽1张牌，之后每回合少抽3张牌。当你即将受到伤害时，打出你手牌中的闪，且你的格挡不会自动消失。（核心遗物请勿删除）",
+    "THREE_KINGDOMS-INIT_RELIC_ONE.description": "每回合结束时手牌至多存在[blue]{HandLimit:diff()}[/blue]张，多于则丢弃。\n回合结束不再自动丢弃手牌，首回合抽6张牌，之后每回合抽2张牌。\n当你即将受到伤害时，打出你手牌中的闪，且你的格挡不会自动消失。",
     "THREE_KINGDOMS-INIT_RELIC_ONE.selectionScreenPrompt": "请选择{CardDraw:diff()}张牌进行丢弃。",
     "THREE_KINGDOMS-INIT_RELIC_ONE.flavor": "三国杀玩法核心遗物",
     "THREE_KINGDOMS-QI_LIN_GONG.title": "麒麟弓",
@@ -23,5 +23,8 @@
     "THREE_KINGDOMS-ZHU_GE_LIAN_NU.flavor": "诸葛连弩",
     "THREE_KINGDOMS-ZHU_QUE_YU_SHAN.title": "朱雀羽扇",
     "THREE_KINGDOMS-ZHU_QUE_YU_SHAN.description": "拾取时，将所有杀变化为火杀。",
-    "THREE_KINGDOMS-ZHU_QUE_YU_SHAN.flavor": "朱雀羽扇"
+    "THREE_KINGDOMS-ZHU_QUE_YU_SHAN.flavor": "朱雀羽扇",
+    "THREE_KINGDOMS-FEI_YANG_BA_HU.title": "飞扬跋扈",
+    "THREE_KINGDOMS-FEI_YANG_BA_HU.description": "每回合结束时手牌至多存在[blue]{HandLimit:diff()}[/blue]张，多于则丢弃。\n回合结束不再自动丢弃手牌，首回合抽7张牌，之后每回合抽3张牌。\n当你即将受到伤害时，打出你手牌中的闪，且你的格挡不会自动消失。",
+    "THREE_KINGDOMS-FEI_YANG_BA_HU.selectionScreenPrompt": "请选择{CardDraw:diff()}张牌进行丢弃。"
 }

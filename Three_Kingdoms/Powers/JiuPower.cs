@@ -18,9 +18,9 @@ public class JiuPower : CustomPowerModel
     public override string? CustomPackedIconPath => "res://Three_Kingdoms/images/powers/Jiu.png";
     public override string? CustomBigIconPath => "res://Three_Kingdoms/images/powers/Jiu.png";
 
-    public override decimal ModifyDamageMultiplicative(Creature? target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource)
+    public override decimal ModifyDamageMultiplicative(Creature? target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource, CardPlay? cardPlay)
     {
-        if (!(cardSource?.Type is CardType.Attack && cardSource.Owner == Owner.Player&&target != Owner))
+        if (!(cardSource?.Type is CardType.Attack && cardSource.Owner == Owner.Player && target != Owner))
         {
             return 1m;
         }

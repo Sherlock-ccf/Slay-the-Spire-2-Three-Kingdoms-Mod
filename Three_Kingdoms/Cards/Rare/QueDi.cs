@@ -12,7 +12,7 @@ namespace Three_Kingdoms.Cards.Rare;
 [Pool(typeof(TkCardPool))]
 public class QueDi : CustomCardModel
 {
-	public string SfxPath => $"res://Three_Kingdoms/sfx/{nameof(QueDi)}.mp3";
+    public string SfxPath => $"res://Three_Kingdoms/sfx/{nameof(QueDi)}.mp3";
     private const int energyCost = 0;
     private const CardType type = CardType.Skill;
     private const CardRarity rarity = CardRarity.Rare;
@@ -24,8 +24,8 @@ public class QueDi : CustomCardModel
     }
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-		CardPlayer.PlayCardSfx(SfxPath);
-        await CreatureCmd.LoseMaxHp(choiceContext, Owner.Creature, 3m, isFromCard: true);
+        CardPlayer.PlayCardSfx(SfxPath);
+        await CreatureCmd.LoseMaxHp(choiceContext, Owner.Creature, 3m, this);
         if (IsUpgraded)
         {
             await CardPileCmd.Draw(choiceContext, 1, Owner);

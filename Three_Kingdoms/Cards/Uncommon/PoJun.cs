@@ -40,7 +40,7 @@ public class PoJun : CustomCardModel
 		CardPlayer.PlayCardSfx(SfxPath);
         ArgumentNullException.ThrowIfNull(cardPlay.Target, "cardPlay.Target");
         await PowerCmd.Apply<WeakPower>(choiceContext, cardPlay.Target, DynamicVars["WeakGive"].BaseValue, Owner.Creature, this);
-        await DamageCmd.Attack(DynamicVars.CalculatedDamage).FromCard(this).Targeting(cardPlay.Target)
+        await DamageCmd.Attack(DynamicVars.CalculatedDamage).FromCard(this, cardPlay).Targeting(cardPlay.Target)
             .Execute(choiceContext);
     }
     protected override void OnUpgrade()

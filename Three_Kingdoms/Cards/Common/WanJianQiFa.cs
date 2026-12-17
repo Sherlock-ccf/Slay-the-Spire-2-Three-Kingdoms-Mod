@@ -20,7 +20,7 @@ public class WanJianQiFa : CustomCardModel
     private const bool shouldShowInCardLibrary = true;
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [
-        new DamageVar(7m, ValueProp.Move)
+        new DamageVar(8m, ValueProp.Move)
     ];
 
     public override string PortraitPath => $"res://Three_Kingdoms/images/cards/{nameof(WanJianQiFa)}.png";
@@ -36,7 +36,7 @@ public class WanJianQiFa : CustomCardModel
             return;
         }
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
-        .FromCard(this)
+        .FromCard(this, cardPlay)
         .TargetingAllOpponents(CombatState)
         .Execute(choiceContext);
     }

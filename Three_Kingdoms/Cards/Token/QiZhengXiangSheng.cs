@@ -47,7 +47,7 @@ public class QiZhengXiangSheng : CustomCardModel
         else
         {
             await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
-            .FromCard(this)
+            .FromCard(this, cardPlay)
             .Targeting(enermy)
             .Execute(choiceContext);
             await PlayerCmd.GainEnergy(1, Owner);

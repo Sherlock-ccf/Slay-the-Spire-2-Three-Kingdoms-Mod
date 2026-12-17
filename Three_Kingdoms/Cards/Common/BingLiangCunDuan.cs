@@ -23,7 +23,7 @@ public class BingLiangCunDuan : CustomCardModel
     protected override IEnumerable<IHoverTip> ExtraHoverTips
     => new[] { HoverTipFactory.FromPower<VulnerablePower>() };
     protected override IEnumerable<DynamicVar> CanonicalVars => [
-        new PowerVar<VulnerablePower>(1m),
+        new PowerVar<VulnerablePower>(2m),
     ];
     public BingLiangCunDuan() : base(energyCost, type, rarity, targetType, shouldShowInCardLibrary)
     {

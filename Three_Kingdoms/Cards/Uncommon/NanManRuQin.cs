@@ -41,7 +41,7 @@ public class NanManRuQin : CustomCardModel
             if(enermy.Monster?.IntendsToAttack==false)
             {
                 await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
-                .FromCard(this)
+                .FromCard(this, cardPlay)
                 .Targeting(enermy)
                 .Execute(choiceContext);
             }

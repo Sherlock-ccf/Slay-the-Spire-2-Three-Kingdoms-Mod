@@ -1,0 +1,14 @@
+# Local editor settings and generated user data
+/.vscode/
+/Three_Kingdoms/%SystemDrive%/
+/Three_Kingdoms/Godot/app_userdata/
+/Three_Kingdoms/Godot/editor_settings-*.tres
+
+# Animation sources. Godot uses the processed WebP frames and choose_frames.res.
+/Three_Kingdoms/Three_Kingdoms/anim/attack_120_raw_frames/
+/Three_Kingdoms/Three_Kingdoms/anim/idle_120_raw_frames/
+/Three_Kingdoms/Three_Kingdoms/anim/attack.mp4
+/Three_Kingdoms/Three_Kingdoms/anim/idle.mp4
+/Three_Kingdoms/Three_Kingdoms/tk_scenes/choose.mp4
+/Three_Kingdoms/Three_Kingdoms/tk_scenes/choose.ogv
+/Three_Kingdoms/Three_Kingdoms/tk_scenes/choose.ogv.uid

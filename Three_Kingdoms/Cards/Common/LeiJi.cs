@@ -44,7 +44,7 @@ public class LeiJi : CustomCardModel
                 break;
             }
             await DamageCmd.Attack(DynamicVars.Damage.BaseValue).WithHitCount(3)
-            .FromCard(this)
+            .FromCard(this,cardPlay)
             .Targeting(cardPlay.Target)
             .Execute(choiceContext);
         }

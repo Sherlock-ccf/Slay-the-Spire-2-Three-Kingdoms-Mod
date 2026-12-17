@@ -37,7 +37,7 @@ public class ShenPei : CustomCardModel
         if (cardPlay.Target != null)
         {
             await DamageCmd.Attack(DynamicVars["HpLost"].BaseValue)
-            .FromCard(this)
+            .FromCard(this, cardPlay)
             .Targeting(cardPlay.Target)
             .Execute(choiceContext);
         }

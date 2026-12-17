@@ -24,7 +24,7 @@ public class TuXi : CustomCardModel
 
     public override string PortraitPath => $"res://Three_Kingdoms/images/cards/{nameof(TuXi)}.png";
     protected override IEnumerable<DynamicVar> CanonicalVars => [
-        new DynamicVar("StrengthLoss", 1m)
+        new DynamicVar("StrengthLoss", 2m)
     ];
     public TuXi() : base(energyCost, type, rarity, targetType, shouldShowInCardLibrary)
     {
@@ -38,7 +38,7 @@ public class TuXi : CustomCardModel
             foreach (Creature enermy in CombatState.HittableEnemies)
             {
                 await PowerCmd.Apply<StrengthPower>(choiceContext, enermy, -DynamicVars["StrengthLoss"].BaseValue, Owner.Creature, this);
-                await PowerCmd.Apply<StrengthPower>(choiceContext, Owner.Creature, 1m, Owner.Creature, this);
+                await PowerCmd.Apply<StrengthPower>(choiceContext, Owner.Creature, 2m, Owner.Creature, this);
             }
         }
     }

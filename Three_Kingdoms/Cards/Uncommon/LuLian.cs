@@ -51,7 +51,7 @@ public class LuLian : CustomCardModel
         }
         await CardPileCmd.Draw(choiceContext, 1, Owner);
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
-            .FromCard(this)
+            .FromCard(this, cardPlay)
             .Targeting(target)
             .Execute(choiceContext);
     }

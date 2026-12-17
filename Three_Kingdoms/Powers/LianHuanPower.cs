@@ -23,7 +23,7 @@ public class LianHuanPower : CustomPowerModel
                 if (creature != target && creature.HasPower<LianHuanPower>())
                 {
                     await PowerCmd.Remove<LianHuanPower>(creature);
-                    await CreatureCmd.Damage(choiceContext, creature, result.UnblockedDamage, ValueProp.Unpowered, cardSource);
+                    await CreatureCmd.Damage(choiceContext, creature, result.UnblockedDamage, ValueProp.Unpowered, cardSource, null);
                 }
             }
             await PowerCmd.Remove<LianHuanPower>(target);

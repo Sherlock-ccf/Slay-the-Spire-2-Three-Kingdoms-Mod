@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://cejqjeipgqe0n"]
 
-[ext_resource type="Texture2D" uid="uid://cyosnmab8d1ob" path="res://Three_Kingdoms/tk_scenes/frame_0.00s.png" id="1_f7fej"]
+[ext_resource type="Script" path="res://Three_Kingdoms/tk_scenes/TkChoosePlayer.gd" id="1_choose"]
 
 [node name="TestBg" type="Control"]
 layout_mode = 3
@@ -27,7 +27,7 @@ grow_vertical = 2
 color = Color(0.44705883, 0.49803922, 1, 1)
 metadata/_edit_lock_ = true
 
-[node name="Icon" type="TextureRect" parent="."]
+[node name="ChooseVideo" type="TextureRect" parent="."]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
@@ -39,7 +39,10 @@ offset_bottom = 576.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.50376505, 0.4973343)
-texture = ExtResource("1_f7fej")
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+script = ExtResource("1_choose")
 
 [node name="ash1" type="CPUParticles2D" parent="."]
 position = Vector2(1832, -17)

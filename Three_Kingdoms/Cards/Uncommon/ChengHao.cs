@@ -20,7 +20,7 @@ public class ChengHao : CustomCardModel
     private const CardRarity rarity = CardRarity.Uncommon;
     private const TargetType targetType = TargetType.Self;
     private const bool shouldShowInCardLibrary = true;
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(1)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(2)];
     public override string PortraitPath => $"res://Three_Kingdoms/images/cards/{nameof(ChengHao)}.png";
     protected override IEnumerable<IHoverTip> ExtraHoverTips => new List<IHoverTip> { HoverTipFactory.FromKeyword(TkKeywords.Fire), HoverTipFactory.FromPower<LianHuanPower>() };
     public ChengHao() : base(energyCost, type, rarity, targetType, shouldShowInCardLibrary)

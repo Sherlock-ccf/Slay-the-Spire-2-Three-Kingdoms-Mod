@@ -1,4 +1,6 @@
-[gd_scene format=3 uid="uid://cvtdsx5v7l4b4"]
+[gd_scene load_steps=2 format=3 uid="uid://cvtdsx5v7l4b4"]
+
+[ext_resource type="PackedScene" path="res://Three_Kingdoms/anim/idle.tscn" id="1_idle"]
 
 [node name="RegentRestSite" type="Node2D" unique_id=2070845089]
 scale = Vector2(0.760006, 0.760006)
@@ -9,6 +11,10 @@ offset_top = -327.629
 offset_right = 363.3982
 offset_bottom = 69.05603
 expand_mode = 1
+
+[node name="IdleVisual" parent="." instance=ExtResource("1_idle")]
+position = Vector2(20, 55)
+scale = Vector2(1.1, 1.1)
 
 [node name="ControlRoot" type="Control" parent="." unique_id=2009035107]
 layout_mode = 3

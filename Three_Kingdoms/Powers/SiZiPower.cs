@@ -24,7 +24,7 @@ public class SiZiPower : CustomPowerModel
     {
         DynamicVars["Bonus"].BaseValue = upgraded ? 6m : 3m;
     }
-    public override decimal ModifyDamageAdditive(Creature? target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource)
+    public override decimal ModifyDamageAdditive(Creature? target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource, CardPlay? cardPlay)
     {
         if (dealer != Owner || target == Owner)
         {

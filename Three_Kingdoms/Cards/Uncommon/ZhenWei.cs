@@ -34,7 +34,7 @@ public class ZhenWei : CustomCardModel
         if (list.Count != 0 && CombatState != null && CombatState.HittableEnemies.Count > 0)
         {
             await DamageCmd.Attack(DynamicVars.Damage.BaseValue).WithHitCount(list.Count)
-            .FromCard(this)
+            .FromCard(this, cardPlay)
             .TargetingAllOpponents(CombatState)
             .Execute(choiceContext);
             foreach (Creature enermy in CombatState.HittableEnemies)

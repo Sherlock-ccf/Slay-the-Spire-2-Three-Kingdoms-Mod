@@ -1,0 +1,634 @@
+[gd_scene load_steps=122 format=3]
+
+[ext_resource type="Shader" path="res://Three_Kingdoms/anim/attack_soft_edges.gdshader" id="soft_edges"]
+
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0001.webp" id="frame_0001"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0002.webp" id="frame_0002"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0003.webp" id="frame_0003"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0004.webp" id="frame_0004"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0005.webp" id="frame_0005"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0006.webp" id="frame_0006"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0007.webp" id="frame_0007"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0008.webp" id="frame_0008"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0009.webp" id="frame_0009"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0010.webp" id="frame_0010"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0011.webp" id="frame_0011"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0012.webp" id="frame_0012"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0013.webp" id="frame_0013"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0014.webp" id="frame_0014"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0015.webp" id="frame_0015"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0016.webp" id="frame_0016"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0017.webp" id="frame_0017"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0018.webp" id="frame_0018"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0019.webp" id="frame_0019"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0020.webp" id="frame_0020"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0021.webp" id="frame_0021"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0022.webp" id="frame_0022"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0023.webp" id="frame_0023"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0024.webp" id="frame_0024"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0025.webp" id="frame_0025"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0026.webp" id="frame_0026"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0027.webp" id="frame_0027"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0028.webp" id="frame_0028"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0029.webp" id="frame_0029"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0030.webp" id="frame_0030"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0031.webp" id="frame_0031"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0032.webp" id="frame_0032"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0033.webp" id="frame_0033"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0034.webp" id="frame_0034"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0035.webp" id="frame_0035"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0036.webp" id="frame_0036"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0037.webp" id="frame_0037"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0038.webp" id="frame_0038"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0039.webp" id="frame_0039"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0040.webp" id="frame_0040"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0041.webp" id="frame_0041"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0042.webp" id="frame_0042"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0043.webp" id="frame_0043"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0044.webp" id="frame_0044"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0045.webp" id="frame_0045"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0046.webp" id="frame_0046"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0047.webp" id="frame_0047"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0048.webp" id="frame_0048"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0049.webp" id="frame_0049"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0050.webp" id="frame_0050"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0051.webp" id="frame_0051"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0052.webp" id="frame_0052"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0053.webp" id="frame_0053"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0054.webp" id="frame_0054"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0055.webp" id="frame_0055"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0056.webp" id="frame_0056"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0057.webp" id="frame_0057"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0058.webp" id="frame_0058"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0059.webp" id="frame_0059"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0060.webp" id="frame_0060"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0061.webp" id="frame_0061"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0062.webp" id="frame_0062"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0063.webp" id="frame_0063"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0064.webp" id="frame_0064"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0065.webp" id="frame_0065"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0066.webp" id="frame_0066"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0067.webp" id="frame_0067"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0068.webp" id="frame_0068"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0069.webp" id="frame_0069"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0070.webp" id="frame_0070"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0071.webp" id="frame_0071"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0072.webp" id="frame_0072"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0073.webp" id="frame_0073"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0074.webp" id="frame_0074"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0075.webp" id="frame_0075"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0076.webp" id="frame_0076"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0077.webp" id="frame_0077"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0078.webp" id="frame_0078"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0079.webp" id="frame_0079"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0080.webp" id="frame_0080"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0081.webp" id="frame_0081"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0082.webp" id="frame_0082"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0083.webp" id="frame_0083"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0084.webp" id="frame_0084"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0085.webp" id="frame_0085"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0086.webp" id="frame_0086"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0087.webp" id="frame_0087"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0088.webp" id="frame_0088"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0089.webp" id="frame_0089"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0090.webp" id="frame_0090"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0091.webp" id="frame_0091"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0092.webp" id="frame_0092"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0093.webp" id="frame_0093"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0094.webp" id="frame_0094"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0095.webp" id="frame_0095"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0096.webp" id="frame_0096"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0097.webp" id="frame_0097"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0098.webp" id="frame_0098"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0099.webp" id="frame_0099"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0100.webp" id="frame_0100"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0101.webp" id="frame_0101"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0102.webp" id="frame_0102"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0103.webp" id="frame_0103"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0104.webp" id="frame_0104"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0105.webp" id="frame_0105"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0106.webp" id="frame_0106"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0107.webp" id="frame_0107"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0108.webp" id="frame_0108"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0109.webp" id="frame_0109"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0110.webp" id="frame_0110"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0111.webp" id="frame_0111"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0112.webp" id="frame_0112"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0113.webp" id="frame_0113"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0114.webp" id="frame_0114"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0115.webp" id="frame_0115"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0116.webp" id="frame_0116"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0117.webp" id="frame_0117"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/anim/attack_120_sharp_frames/frame_0118.webp" id="frame_0118"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_attack"]
+animations = [{
+"frames": [
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0001")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0002")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0003")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0004")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0005")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0006")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0007")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0008")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0009")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0010")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0011")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0012")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0013")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0014")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0015")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0016")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0017")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0018")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0019")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0020")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0021")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0022")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0023")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0024")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0025")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0026")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0027")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0028")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0029")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0030")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0031")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0032")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0033")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0034")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0035")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0036")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0037")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0038")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0039")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0040")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0041")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0042")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0043")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0044")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0045")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0046")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0047")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0048")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0049")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0050")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0051")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0052")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0053")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0054")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0055")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0056")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0057")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0058")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0059")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0060")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0061")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0062")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0063")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0064")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0065")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0066")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0067")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0068")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0069")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0070")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0071")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0072")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0073")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0074")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0075")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0076")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0077")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0078")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0079")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0080")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0081")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0082")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0083")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0084")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0085")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0086")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0087")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0088")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0089")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0090")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0091")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0092")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0093")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0094")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0095")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0096")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0097")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0098")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0099")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0100")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0101")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0102")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0103")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0104")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0105")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0106")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0107")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0108")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0109")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0110")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0111")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0112")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0113")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0114")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0115")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0116")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0117")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("frame_0118")
+}
+],
+"loop": false,
+"name": &"attack",
+"speed": 120.0
+}]
+
+[sub_resource type="ShaderMaterial" id="SoftEdges"]
+shader = ExtResource("soft_edges")
+
+[node name="TkAttack" type="Node2D"]
+
+[node name="Visuals" type="AnimatedSprite2D" parent="."]
+unique_name_in_owner = true
+material = SubResource("SoftEdges")
+position = Vector2(-4, -177)
+scale = Vector2(0.77, 0.77)
+sprite_frames = SubResource("SpriteFrames_attack")
+animation = &"attack"
+autoplay = "attack"
+flip_h = true
+
+[node name="Bounds" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = -93.0
+offset_top = -187.0
+offset_right = 93.0
+
+[node name="IntentPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -212)
+
+[node name="CenterPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -96)

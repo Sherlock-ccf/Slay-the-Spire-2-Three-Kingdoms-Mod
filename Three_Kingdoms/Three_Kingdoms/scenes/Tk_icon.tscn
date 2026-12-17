@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://daros0ago5qwe"]
 
-[ext_resource type="Texture2D" uid="uid://ddj2uok0ove6s" path="res://icon.svg" id="1_f3r1g"]
+[ext_resource type="Texture2D" path="res://Three_Kingdoms/images/icon/Tk_icon.svg" id="1_f3r1g"]
 
 [node name="WatcherIcon" type="TextureRect"]
 anchors_preset = 15

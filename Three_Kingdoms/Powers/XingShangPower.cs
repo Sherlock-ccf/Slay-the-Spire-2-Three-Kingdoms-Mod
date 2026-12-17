@@ -14,7 +14,7 @@ public class XingShangPower : CustomPowerModel
     public override PowerStackType StackType => PowerStackType.Single;
     public override string? CustomPackedIconPath => "res://Three_Kingdoms/images/powers/XingShang.png";
     public override string? CustomBigIconPath => "res://Three_Kingdoms/images/powers/XingShang.png";
-    public override async Task AfterDeath(PlayerChoiceContext choiceContext, Creature target, bool wasRemovalPrevented, float deathAnimLength)
+    public override async Task AfterDeath(PlayerChoiceContext choiceContext, Creature target,CardModel? source, bool wasRemovalPrevented, float deathAnimLength)
     {
         if (target.Side != Owner.Side && Owner.Player != null)
         {

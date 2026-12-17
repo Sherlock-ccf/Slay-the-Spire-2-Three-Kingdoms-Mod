@@ -39,7 +39,7 @@ public class JiMie : CustomCardModel
         if (cardPlay.Target != null)
         {
             await DamageCmd.Attack(cardPlay.Target.MaxHp)
-            .FromCard(this)
+            .FromCard(this, cardPlay)
             .Targeting(cardPlay.Target)
             .Execute(choiceContext);
         }

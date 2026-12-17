@@ -21,6 +21,7 @@ namespace Three_Kingdoms.Relics;
 public class InitRelicOne : CustomRelicModel
 {
     public override RelicRarity Rarity => RelicRarity.Starter;
+    public override RelicModel? GetUpgradeReplacement() => ModelDb.Relic<FeiYangBaHu>();
     protected override IEnumerable<DynamicVar> CanonicalVars => [
         new DynamicVar("CardDraw", 0m),
         new DynamicVar("HandLimit", 4m),
@@ -91,7 +92,7 @@ public class InitRelicOne : CustomRelicModel
         return count + 1;
     }
 
-    public override decimal ModifyHpLostAfterOstyLate(Creature target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource)
+    public override decimal ModifyHpLostAfterOstyLate(Creature target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource, DamagePreviewTiming timing)
     {
         if (!CombatManager.Instance.IsInProgress)
         {

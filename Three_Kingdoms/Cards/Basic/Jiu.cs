@@ -12,7 +12,7 @@ using Three_Kingdoms.Cards.Ancient;
 namespace Three_Kingdoms.Cards.Basic;
 
 [Pool(typeof(TkCardPool))]
-public class Jiu : CustomCardModel
+public class Jiu : CustomCardModel, ITranscendenceCard
 {
 	public string SfxPath => $"res://Three_Kingdoms/sfx/{nameof(Jiu)}.mp3";
     private const int energyCost = 2;
@@ -23,7 +23,7 @@ public class Jiu : CustomCardModel
     protected override IEnumerable<DynamicVar> CanonicalVars => [
         new HealVar(3m),
     ];
-    public CardModel GetTranscendenceTransformedCard() => ModelDb.Card<LieJiu>();
+    public CardModel GetTranscendenceTransformedCard() => ModelDb.Card<ShuLi>();
     public override string PortraitPath => $"res://Three_Kingdoms/images/cards/{nameof(Jiu)}.png";
     public Jiu() : base(energyCost, type, rarity, targetType, shouldShowInCardLibrary)
     {

@@ -23,5 +23,8 @@
     "THREE_KINGDOMS-ZHU_GE_LIAN_NU.flavor": "Zhuge Crossbow",
     "THREE_KINGDOMS-ZHU_QUE_YU_SHAN.title": "Vermilion Feather Fan",
     "THREE_KINGDOMS-ZHU_QUE_YU_SHAN.description": "When picked up, transform all Slash into Fire Slash.",
-    "THREE_KINGDOMS-ZHU_QUE_YU_SHAN.flavor": "Vermilion Feather Fan"
+    "THREE_KINGDOMS-ZHU_QUE_YU_SHAN.flavor": "Vermilion Feather Fan",
+    "THREE_KINGDOMS-FEI_YANG_BA_HU.title": "Unbridled Arrogance",
+    "THREE_KINGDOMS-FEI_YANG_BA_HU.description": "At the end of each turn, discard down to [blue]{HandLimit:diff()}[/blue] cards.\nKeep the rest of your hand between turns. Draw 7 cards on your first turn and 3 on each turn thereafter.\nWhen you would take damage, automatically play a Dodge from your hand if you have one. Your Block no longer expires.",
+    "THREE_KINGDOMS-FEI_YANG_BA_HU.selectionScreenPrompt": "Choose {CardDraw:diff()} cards to discard."
 }

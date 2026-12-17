@@ -24,7 +24,7 @@ public class FanKui : CustomCardModel
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
 		CardPlayer.PlayCardSfx(SfxPath);
-        await PowerCmd.Apply<FanKuiPower>(choiceContext, Owner.Creature, 1m, Owner.Creature, this);
+        await PowerCmd.Apply<FanKuiPower>(choiceContext, Owner.Creature, 3m, Owner.Creature, this);
     }
     protected override void OnUpgrade()
     {

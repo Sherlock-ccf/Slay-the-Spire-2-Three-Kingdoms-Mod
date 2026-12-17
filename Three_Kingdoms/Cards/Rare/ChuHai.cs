@@ -38,7 +38,7 @@ public class ChuHai : CustomCardModel
         ArgumentNullException.ThrowIfNull(cardPlay.Target, "cardPlay.Target");
         bool shouldTriggerFatal = cardPlay.Target.Powers.All((PowerModel p) => p.ShouldOwnerDeathTriggerFatal());
         AttackCommand attackCommand = await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
-        .FromCard(this)
+        .FromCard(this, cardPlay)
         .Targeting(cardPlay.Target)
         .Execute(choiceContext);
         if (shouldTriggerFatal && attackCommand.Results.Any((List<DamageResult> r) => r.Any((DamageResult g) => g.WasTargetKilled)))

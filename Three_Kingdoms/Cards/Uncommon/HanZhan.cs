@@ -34,7 +34,7 @@ public class HanZhan : CustomCardModel
             await PowerCmd.Apply<StrengthPower>(choiceContext, cardPlay.Target, num, Owner.Creature, this);
             await PowerCmd.Apply<StrengthPower>(choiceContext, Owner.Creature, num, Owner.Creature, this);
             await DamageCmd.Attack(DynamicVars.Damage.BaseValue).WithHitCount(num)
-            .FromCard(this)
+            .FromCard(this, cardPlay)
             .Targeting(cardPlay.Target)
             .Execute(choiceContext);
         }

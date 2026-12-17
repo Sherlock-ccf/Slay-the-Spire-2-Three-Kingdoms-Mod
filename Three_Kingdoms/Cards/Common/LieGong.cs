@@ -19,7 +19,7 @@ public class LieGong : CustomCardModel
     private const TargetType targetType = TargetType.AnyEnemy;
     private const bool shouldShowInCardLibrary = true;
 
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(8, ValueProp.Move)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(10, ValueProp.Move)];
 
     public override string PortraitPath => $"res://Three_Kingdoms/images/cards/{nameof(LieGong)}.png";
 
@@ -33,13 +33,13 @@ public class LieGong : CustomCardModel
         {
             int HitCount = (cardPlay.Target.CurrentHp >= Owner.Creature.CurrentHp) ? 2 : 1;
             await DamageCmd.Attack(DynamicVars.Damage.BaseValue).WithHitCount(HitCount)
-            .FromCard(this)
+            .FromCard(this,cardPlay)
             .Targeting(cardPlay.Target)
             .Execute(choiceContext);
         }
     }
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(2);
+        DynamicVars.Damage.UpgradeValueBy(3);
     }
 }
